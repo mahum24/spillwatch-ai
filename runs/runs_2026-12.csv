@@ -1235,3 +1235,4 @@ snapshot_at,overflows,rows_written,keyframe,companies
 2026-12-13T14:53:03+00:00,10791,877,False,"{""anglian"": 1438, ""northumbrian"": 1578, ""south_west"": 1342, ""thames"": 573, ""united_utilities"": 2255, ""wessex"": 1427, ""yorkshire"": 2178}"
 2026-12-13T14:58:14+00:00,11797,849,False,"{""anglian"": 1438, ""northumbrian"": 1578, ""south_west"": 1342, ""southern"": 1006, ""thames"": 573, ""united_utilities"": 2255, ""wessex"": 1427, ""yorkshire"": 2178}"
 2026-12-13T15:08:01+00:00,14214,632,False,"{""anglian"": 1438, ""northumbrian"": 1578, ""severn_trent"": 2417, ""south_west"": 1342, ""southern"": 1006, ""thames"": 573, ""united_utilities"": 2255, ""wessex"": 1427, ""yorkshire"": 2178}"
+2026-12-13T15:23:03+00:00,14214,1422,False,"{""anglian"": 1438, ""northumbrian"": 1578, ""severn_trent"": 2417, ""south_west"": 1342, ""southern"": 1006, ""thames"": 573, ""united_utilities"": 2255, ""wessex"": 1427, ""yorkshire"": 2178}"
